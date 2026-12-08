@@ -1,0 +1,36 @@
+# Rosé Pine (Main / Dawn) theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml. Source palette: https://rosepinetheme.com/palette
+# Light accents are darkened where needed to stay readable.
+
+blue:
+  light: "#286983"
+  dark: "#9ccfd8"
+green:
+  light: "#45767f"
+  dark: "#95b1ac"
+red:
+  light: "#aa526b"
+  dark: "#eb6f92"
+amber:
+  light: "#9c6110"
+  dark: "#f6c177"
+muted:
+  light: "#9893a5"
+  dark: "#6e6a86"
+subtle:
+  light: "#dfdad9"
+  dark: "#332f4a"
+selected_bg:
+  light: "#dfdad9"
+  dark: "#332f4a"
+selected_fg:
+  light: "#575279"
+  dark: "#e0def4"
+hover_bg:
+  light: "#f2e9e1"
+  dark: "#1f1d2e"
+on_accent:
+  light: "#faf4ed"
+  dark: "#191724"

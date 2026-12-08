@@ -1,0 +1,36 @@
+# Kanagawa (Wave / Lotus) theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml. Source palette: https://github.com/rebelot/kanagawa.nvim
+# Light accents are darkened where needed to stay readable.
+
+blue:
+  light: "#4d699b"
+  dark: "#7e9cd8"
+green:
+  light: "#596e3e"
+  dark: "#98bb6c"
+red:
+  light: "#be3749"
+  dark: "#e46876"
+amber:
+  light: "#716b3c"
+  dark: "#e6c384"
+muted:
+  light: "#8a8980"
+  dark: "#727169"
+subtle:
+  light: "#d5cea3"
+  dark: "#363646"
+selected_bg:
+  light: "#d5cea3"
+  dark: "#363646"
+selected_fg:
+  light: "#545464"
+  dark: "#dcd7ba"
+hover_bg:
+  light: "#e7dba0"
+  dark: "#2a2a37"
+on_accent:
+  light: "#f2ecbc"
+  dark: "#1f1f28"

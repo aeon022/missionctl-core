@@ -1,0 +1,36 @@
+# GitHub theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml. Source palette: https://github.com/primer/primitives
+# Light accents are darkened where needed to stay readable.
+
+blue:
+  light: "#0969da"
+  dark: "#58a6ff"
+green:
+  light: "#1a7f37"
+  dark: "#3fb950"
+red:
+  light: "#cf222e"
+  dark: "#f85149"
+amber:
+  light: "#9a6700"
+  dark: "#d29922"
+muted:
+  light: "#818b98"
+  dark: "#7d8590"
+subtle:
+  light: "#d0d7de"
+  dark: "#30363d"
+selected_bg:
+  light: "#d0d7de"
+  dark: "#30363d"
+selected_fg:
+  light: "#1f2328"
+  dark: "#e6edf3"
+hover_bg:
+  light: "#f6f8fa"
+  dark: "#161b22"
+on_accent:
+  light: "#ffffff"
+  dark: "#0d1117"

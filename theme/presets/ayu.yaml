@@ -1,0 +1,36 @@
+# Ayu theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml. Source palette: https://github.com/ayu-theme/ayu-colors
+# Light accents are darkened where needed to stay readable.
+
+blue:
+  light: "#1776b9"
+  dark: "#59c2ff"
+green:
+  light: "#5e7d00"
+  dark: "#aad94c"
+red:
+  light: "#df1818"
+  dark: "#f07178"
+amber:
+  light: "#a2650c"
+  dark: "#ffb454"
+muted:
+  light: "#8a9199"
+  dark: "#6c7380"
+subtle:
+  light: "#e1e2e4"
+  dark: "#232834"
+selected_bg:
+  light: "#e1e2e4"
+  dark: "#232834"
+selected_fg:
+  light: "#5c6166"
+  dark: "#bfbdb6"
+hover_bg:
+  light: "#f3f4f5"
+  dark: "#11151c"
+on_accent:
+  light: "#fcfcfc"
+  dark: "#0b0e14"
