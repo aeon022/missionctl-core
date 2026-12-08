@@ -66,7 +66,7 @@ func loadPresets() map[string]themeConfig {
 //  1. `preset:` — one of the built-in named palettes (currently catppuccin,
 //     dracula, gruvbox, nord, one-dark, solarized, tokyo-night, ayu,
 //     everforest, github, kanagawa, rose-pine, space, zen, amber, paper,
-//     neon, synthwave, hologram, washi, matcha, ai, sakura, and
+//     neon, synthwave, hologram, washi, matcha, ai, sakura, signal, and
 //     terminal = your terminal's own ANSI palette), applied
 //     wholesale first. An unknown/misspelled name is silently ignored, same
 //     as a missing config file — not every user wants to customize.

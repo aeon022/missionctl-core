@@ -1,0 +1,35 @@
+# Signal theme for the missionctl suite: anthracite and signal yellow, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#7d5d00"
+  dark: "#ffc919"
+green:
+  light: "#2f6f2a"
+  dark: "#8fd47c"
+red:
+  light: "#b3261e"
+  dark: "#ff6b5e"
+amber:
+  light: "#a54a00"
+  dark: "#ff9a3d"
+muted:
+  light: "#62686b"
+  dark: "#8b9195"
+subtle:
+  light: "#d6d8d4"
+  dark: "#33373b"
+selected_bg:
+  light: "#d6d8d4"
+  dark: "#33373b"
+selected_fg:
+  light: "#24272a"
+  dark: "#d9dcdd"
+hover_bg:
+  light: "#eaebe8"
+  dark: "#24272a"
+on_accent:
+  light: "#f6f6f4"
+  dark: "#161718"

@@ -6,7 +6,7 @@ import "testing"
 // terminal silently mixes in another palette.
 func TestBothModePresetsAreComplete(t *testing.T) {
 	for _, name := range []string{"ayu", "everforest", "github", "kanagawa", "rose-pine",
-		"space", "zen", "amber", "paper", "neon", "synthwave", "hologram", "washi", "matcha", "ai", "sakura"} {
+		"space", "zen", "amber", "paper", "neon", "synthwave", "hologram", "washi", "matcha", "ai", "sakura", "signal"} {
 		p, ok := presets[name]
 		if !ok {
 			t.Fatalf("%s: preset missing", name)
