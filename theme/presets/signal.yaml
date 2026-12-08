@@ -17,19 +17,19 @@ amber:
   dark: "#ff9a3d"
 muted:
   light: "#62686b"
-  dark: "#8b9195"
+  dark: "#969ca0"
 subtle:
   light: "#d6d8d4"
-  dark: "#33373b"
+  dark: "#40454a"
 selected_bg:
   light: "#d6d8d4"
-  dark: "#33373b"
+  dark: "#40454a"
 selected_fg:
   light: "#24272a"
-  dark: "#d9dcdd"
+  dark: "#dcdfe0"
 hover_bg:
   light: "#eaebe8"
-  dark: "#24272a"
+  dark: "#2f3337"
 on_accent:
   light: "#f6f6f4"
-  dark: "#161718"
+  dark: "#26292c"
