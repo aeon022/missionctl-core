@@ -4,6 +4,7 @@ import (
 	"database/sql"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 
@@ -42,6 +43,9 @@ func TestCheckSQLite(t *testing.T) {
 }
 
 func TestCheckAppleApp(t *testing.T) {
+	if runtime.GOOS != "darwin" {
+		t.Skip("needs osascript")
+	}
 	if c := CheckAppleApp("Calendar", "Calendar"); !c.OK {
 		t.Fatalf("expected a real installed app to pass, got %+v", c)
 	}
