@@ -1,0 +1,35 @@
+# Washi theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#264f78"
+  dark: "#8fa9c9"
+green:
+  light: "#4d6632"
+  dark: "#97ab7f"
+red:
+  light: "#b03a2e"
+  dark: "#d4776a"
+amber:
+  light: "#7c5c0e"
+  dark: "#c9a85c"
+muted:
+  light: "#8a8172"
+  dark: "#8a8376"
+subtle:
+  light: "#ddd3bf"
+  dark: "#383530"
+selected_bg:
+  light: "#ddd3bf"
+  dark: "#383530"
+selected_fg:
+  light: "#35312b"
+  dark: "#d5cdbd"
+hover_bg:
+  light: "#efe8da"
+  dark: "#242320"
+on_accent:
+  light: "#f7f2e7"
+  dark: "#1c1b19"

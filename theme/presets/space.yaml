@@ -1,0 +1,35 @@
+# Space theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#1f5fa8"
+  dark: "#6a9ed4"
+green:
+  light: "#0d6a54"
+  dark: "#46c8a8"
+red:
+  light: "#c03848"
+  dark: "#d8707e"
+amber:
+  light: "#8a6400"
+  dark: "#d9b45a"
+muted:
+  light: "#43628a"
+  dark: "#8aa2c0"
+subtle:
+  light: "#c0d0e0"
+  dark: "#1f3350"
+selected_bg:
+  light: "#c0d0e0"
+  dark: "#1f3350"
+selected_fg:
+  light: "#18304a"
+  dark: "#b4c2d2"
+hover_bg:
+  light: "#eaf0f6"
+  dark: "#0e1620"
+on_accent:
+  light: "#f2f6fa"
+  dark: "#080e18"

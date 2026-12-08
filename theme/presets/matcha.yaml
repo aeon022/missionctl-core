@@ -1,0 +1,35 @@
+# Matcha theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#4f6b2a"
+  dark: "#9fbd7c"
+green:
+  light: "#2f6b50"
+  dark: "#86b89a"
+red:
+  light: "#a8402f"
+  dark: "#d27d6e"
+amber:
+  light: "#745c08"
+  dark: "#cdb264"
+muted:
+  light: "#7c8570"
+  dark: "#7f8a75"
+subtle:
+  light: "#d3d9bd"
+  dark: "#353e32"
+selected_bg:
+  light: "#d3d9bd"
+  dark: "#353e32"
+selected_fg:
+  light: "#2f3628"
+  dark: "#cdd5c3"
+hover_bg:
+  light: "#e8ebd8"
+  dark: "#222821"
+on_accent:
+  light: "#f2f3e6"
+  dark: "#1a1f19"

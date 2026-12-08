@@ -1,0 +1,35 @@
+# Ai theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#17507f"
+  dark: "#82aee0"
+green:
+  light: "#2a6a55"
+  dark: "#86bda6"
+red:
+  light: "#ac3a38"
+  dark: "#dd7f78"
+amber:
+  light: "#765a00"
+  dark: "#d6b466"
+muted:
+  light: "#6d8096"
+  dark: "#6f82a3"
+subtle:
+  light: "#ccd9e4"
+  dark: "#293a58"
+selected_bg:
+  light: "#ccd9e4"
+  dark: "#293a58"
+selected_fg:
+  light: "#1f2f45"
+  dark: "#cbd6e6"
+hover_bg:
+  light: "#e8eef3"
+  dark: "#182338"
+on_accent:
+  light: "#f3f6f8"
+  dark: "#111a2b"

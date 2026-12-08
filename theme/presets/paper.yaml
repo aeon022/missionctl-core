@@ -1,0 +1,35 @@
+# Paper theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#111111"
+  dark: "#e8e8e8"
+green:
+  light: "#1b7f3a"
+  dark: "#6fcf8a"
+red:
+  light: "#c62828"
+  dark: "#f27a7a"
+amber:
+  light: "#7a5a00"
+  dark: "#d8c070"
+muted:
+  light: "#5e5e5e"
+  dark: "#9a9a9a"
+subtle:
+  light: "#d8d8d8"
+  dark: "#2e2e2e"
+selected_bg:
+  light: "#d8d8d8"
+  dark: "#2e2e2e"
+selected_fg:
+  light: "#1f1f1f"
+  dark: "#d0d0d0"
+hover_bg:
+  light: "#f6f6f6"
+  dark: "#101010"
+on_accent:
+  light: "#ffffff"
+  dark: "#0a0a0a"

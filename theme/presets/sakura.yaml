@@ -1,0 +1,35 @@
+# Sakura theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#9c3f62"
+  dark: "#e2a0b4"
+green:
+  light: "#4f6a48"
+  dark: "#97b093"
+red:
+  light: "#b03844"
+  dark: "#d97b80"
+amber:
+  light: "#785a10"
+  dark: "#cfae6c"
+muted:
+  light: "#8c7a80"
+  dark: "#8f7f86"
+subtle:
+  light: "#e4d1d3"
+  dark: "#3f333a"
+selected_bg:
+  light: "#e4d1d3"
+  dark: "#3f333a"
+selected_fg:
+  light: "#3d3036"
+  dark: "#ddcfd4"
+hover_bg:
+  light: "#f3e8e8"
+  dark: "#2a2227"
+on_accent:
+  light: "#faf3f2"
+  dark: "#201a1e"

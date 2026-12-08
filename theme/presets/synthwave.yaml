@@ -1,0 +1,35 @@
+# Synthwave theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#0b6f94"
+  dark: "#36d6f5"
+green:
+  light: "#0f7a55"
+  dark: "#72f1b8"
+red:
+  light: "#c2264a"
+  dark: "#fe5f7a"
+amber:
+  light: "#8a6500"
+  dark: "#fede5d"
+muted:
+  light: "#7d6a9e"
+  dark: "#8a75b8"
+subtle:
+  light: "#dccbf0"
+  dark: "#3d2a66"
+selected_bg:
+  light: "#dccbf0"
+  dark: "#3d2a66"
+selected_fg:
+  light: "#32224f"
+  dark: "#eadcff"
+hover_bg:
+  light: "#f2e8fc"
+  dark: "#241640"
+on_accent:
+  light: "#fbf5ff"
+  dark: "#1a1030"

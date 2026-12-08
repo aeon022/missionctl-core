@@ -1,0 +1,35 @@
+# Zen theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#3a4a58"
+  dark: "#8ea0bc"
+green:
+  light: "#3d6b40"
+  dark: "#80a884"
+red:
+  light: "#b04030"
+  dark: "#d08070"
+amber:
+  light: "#7a6020"
+  dark: "#c8b080"
+muted:
+  light: "#6a6d80"
+  dark: "#8a7a6a"
+subtle:
+  light: "#cccdd8"
+  dark: "#2c2830"
+selected_bg:
+  light: "#cccdd8"
+  dark: "#2c2830"
+selected_fg:
+  light: "#282c38"
+  dark: "#b4bcc6"
+hover_bg:
+  light: "#ecedf2"
+  dark: "#151416"
+on_accent:
+  light: "#f4f5f7"
+  dark: "#0f0e10"

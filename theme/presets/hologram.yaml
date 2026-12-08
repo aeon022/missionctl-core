@@ -1,0 +1,35 @@
+# Hologram theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#00706a"
+  dark: "#3fe0d0"
+green:
+  light: "#1d7a45"
+  dark: "#7ee8a0"
+red:
+  light: "#bd2f43"
+  dark: "#ff7a85"
+amber:
+  light: "#7d6000"
+  dark: "#f2d675"
+muted:
+  light: "#4f7a7e"
+  dark: "#4f8890"
+subtle:
+  light: "#bfe0e0"
+  dark: "#14343f"
+selected_bg:
+  light: "#bfe0e0"
+  dark: "#14343f"
+selected_fg:
+  light: "#0f2f33"
+  dark: "#bfe9ec"
+hover_bg:
+  light: "#e3f4f4"
+  dark: "#08191f"
+on_accent:
+  light: "#f1fbfb"
+  dark: "#041015"

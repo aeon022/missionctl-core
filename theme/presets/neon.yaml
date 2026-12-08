@@ -1,0 +1,35 @@
+# Neon theme for the missionctl suite, light and dark.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#0069c2"
+  dark: "#00e5ff"
+green:
+  light: "#00794a"
+  dark: "#39ff9e"
+red:
+  light: "#c81e43"
+  dark: "#ff4d6d"
+amber:
+  light: "#8a6100"
+  dark: "#ffd84a"
+muted:
+  light: "#6a7096"
+  dark: "#6b74a0"
+subtle:
+  light: "#cfd4ee"
+  dark: "#23263d"
+selected_bg:
+  light: "#cfd4ee"
+  dark: "#23263d"
+selected_fg:
+  light: "#1a1d33"
+  dark: "#d6e4ff"
+hover_bg:
+  light: "#eceefa"
+  dark: "#0e0f1a"
+on_accent:
+  light: "#f6f7fd"
+  dark: "#07070d"

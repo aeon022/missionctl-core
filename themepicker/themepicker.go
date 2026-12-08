@@ -7,6 +7,7 @@
 package themepicker
 
 import (
+	"fmt"
 	"strings"
 
 	"charm.land/lipgloss/v2"
@@ -68,13 +69,18 @@ func (p *Picker) Key(key string) (done string) {
 	return ""
 }
 
+// rows is how many themes show at once, so the popup fits a 24-line terminal.
+const rows = 14
+
 // View draws the popup (about 36 columns wide); place it with overlay.Center.
 func (p Picker) View() string {
 	var b strings.Builder
 	title := lipgloss.NewStyle().Foreground(theme.BlueV2).Bold(true).Render("Colour theme")
 	b.WriteString(title + "\n\n")
 	cur := lipgloss.NewStyle().Background(theme.SelectedBgV2).Foreground(theme.SelectedFgV2).Bold(true)
-	for i, n := range p.names {
+	first := max(0, min(p.cursor-rows/2, len(p.names)-rows))
+	for i := first; i < min(first+rows, len(p.names)); i++ {
+		n := p.names[i]
 		row := "  " + n + strings.Repeat(" ", max(0, 16-len(n))) + " "
 		sw := swatch()
 		if i == p.cursor {
@@ -82,6 +88,9 @@ func (p Picker) View() string {
 		} else {
 			b.WriteString(lipgloss.NewStyle().Foreground(theme.MutedV2).Render(row) + sw + "\n")
 		}
+	}
+	if len(p.names) > rows {
+		b.WriteString(lipgloss.NewStyle().Foreground(theme.SubtleV2).Render(fmt.Sprintf("  %d/%d", p.cursor+1, len(p.names))) + "\n")
 	}
 	if p.err != nil {
 		b.WriteString("\n" + lipgloss.NewStyle().Foreground(theme.RedV2).Render(p.err.Error()) + "\n")
