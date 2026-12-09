@@ -70,6 +70,20 @@ func Apply(name string) error {
 	return nil
 }
 
+// SetDark tells the theme that the terminal background is (no longer) dark, e.g. after macOS
+// switched kitty between light and dark while a long-running TUI was open. It is a no-op when
+// nothing changed; otherwise colors are re-resolved and the OnChange listeners run.
+func SetDark(dark bool) {
+	if dark == darkBG {
+		return
+	}
+	darkBG = dark
+	refreshV2()
+	for _, fn := range listeners {
+		fn()
+	}
+}
+
 var presetLine = regexp.MustCompile(`(?m)^preset:.*$`)
 
 // Save makes name the preset every tool of the suite starts with: it sets `preset:` in

@@ -102,3 +102,23 @@ func TestCycleAdvancesWrapsAndSaves(t *testing.T) {
 		t.Errorf("Cycle must save the choice: %q", b)
 	}
 }
+
+func TestSetDarkReresolvesColorsAndNotifies(t *testing.T) {
+	if err := Apply("terminal"); err != nil {
+		t.Fatal(err)
+	}
+	was, n := darkBG, 0
+	defer SetDark(was)
+	SetDark(false)
+	OnChange(func() { n++ })
+	SetDark(true)
+	dark := MutedV2
+	SetDark(false)
+	if MutedV2 == dark || n != 2 {
+		t.Fatalf("muted must differ between light and dark (terminal preset: 8 vs 7) and listeners run once per change; got %d calls", n)
+	}
+	SetDark(false)
+	if n != 2 {
+		t.Fatal("unchanged value must not notify")
+	}
+}
