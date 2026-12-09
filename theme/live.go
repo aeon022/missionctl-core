@@ -70,6 +70,9 @@ func Apply(name string) error {
 	return nil
 }
 
+// IsDark reports whether the terminal background is currently considered dark.
+func IsDark() bool { return darkBG }
+
 // SetDark tells the theme that the terminal background is (no longer) dark, e.g. after macOS
 // switched kitty between light and dark while a long-running TUI was open. It is a no-op when
 // nothing changed; otherwise colors are re-resolved and the OnChange listeners run.
