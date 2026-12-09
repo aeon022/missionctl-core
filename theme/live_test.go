@@ -1,6 +1,9 @@
 package theme
 
 import (
+	"image/color"
+
+	tea "charm.land/bubbletea/v2"
 	"os"
 	"path/filepath"
 	"strings"
@@ -120,5 +123,15 @@ func TestSetDarkReresolvesColorsAndNotifies(t *testing.T) {
 	SetDark(false)
 	if n != 2 {
 		t.Fatal("unchanged value must not notify")
+	}
+}
+
+func TestWatchHandlesOnlyBackgroundMsg(t *testing.T) {
+	if _, ok := Watch("x"); ok {
+		t.Fatal("foreign message must not be handled")
+	}
+	cmd, ok := Watch(tea.BackgroundColorMsg{Color: color.White})
+	if !ok || cmd == nil || darkBG {
+		t.Fatal("white background must be handled, switch to light and re-arm")
 	}
 }
