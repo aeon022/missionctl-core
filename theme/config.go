@@ -5,6 +5,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"time"
 
 	"github.com/charmbracelet/lipgloss"
 	"go.yaml.in/yaml/v4"
@@ -87,16 +88,35 @@ func loadOverrides() {
 	if name == "" {
 		name = DefaultPreset
 	}
-	preset, ok := presets[name]
+	preset, ok := presets[Resolve(name, time.Now())]
 	if !ok { // misspelled name: behave like no preset rather than an odd palette
 		preset = presets[DefaultPreset]
+		name = DefaultPreset
 	}
 	applyConfig(preset)
 	applyConfig(cfg)
 	current = name
-	if _, ok := presets[name]; !ok {
-		current = DefaultPreset
+}
+
+// Seasonal is the preset name that follows the year through the Zen variants.
+const Seasonal = "zen-season"
+
+// Resolve maps a preset name to the palette that is actually used: "zen-season" becomes
+// zen-haru (Mar–May), zen-natsu (Jun–Aug), zen (autumn, Sep–Nov) or zen-fuyu (Dec–Feb);
+// every other name is returned unchanged. A running TUI keeps its variant until restart.
+func Resolve(name string, now time.Time) string {
+	if name != Seasonal {
+		return name
 	}
+	switch now.Month() {
+	case time.March, time.April, time.May:
+		return "zen-haru"
+	case time.June, time.July, time.August:
+		return "zen-natsu"
+	case time.September, time.October, time.November:
+		return "zen"
+	}
+	return "zen-fuyu"
 }
 
 // DefaultPreset is applied when theme.yaml names no preset (or doesn't exist):

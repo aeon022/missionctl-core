@@ -7,6 +7,7 @@ import (
 	"regexp"
 	"sort"
 	"strings"
+	"time"
 
 	"github.com/charmbracelet/lipgloss"
 )
@@ -35,12 +36,13 @@ func resetToDefaults() {
 	SelectedBg, SelectedFg, HoverBg, OnAccent = defaults.SelectedBg, defaults.SelectedFg, defaults.HoverBg, defaults.OnAccent
 }
 
-// Presets lists the built-in palette names, sorted.
+// Presets lists the built-in palette names plus the seasonal Zen, sorted.
 func Presets() []string {
-	names := make([]string, 0, len(presets))
+	names := make([]string, 0, len(presets)+1)
 	for n := range presets {
 		names = append(names, n)
 	}
+	names = append(names, Seasonal)
 	sort.Strings(names)
 	return names
 }
@@ -55,7 +57,7 @@ func OnChange(fn func()) { listeners = append(listeners, fn) }
 // layered on top (a switch means "show me this palette"); Save keeps the choice for next launch.
 func Apply(name string) error {
 	name = strings.ToLower(strings.TrimSpace(name))
-	preset, ok := presets[name]
+	preset, ok := presets[Resolve(name, time.Now())]
 	if !ok {
 		return fmt.Errorf("unknown theme %q (known: %s)", name, strings.Join(Presets(), ", "))
 	}
@@ -93,7 +95,7 @@ var presetLine = regexp.MustCompile(`(?m)^preset:.*$`)
 // ~/.config/missionctl/theme.yaml, keeping any per-key overrides already in the file.
 func Save(name string) error {
 	name = strings.ToLower(strings.TrimSpace(name))
-	if _, ok := presets[name]; !ok {
+	if _, ok := presets[Resolve(name, time.Now())]; !ok {
 		return fmt.Errorf("unknown theme %q", name)
 	}
 	home, err := os.UserHomeDir()

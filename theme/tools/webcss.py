@@ -2,6 +2,7 @@
 """Writes a preset's web palette (Orbiter/Lander admin CSS) from presets/<name>.yaml.
 
 Usage: webcss.py <preset> <style.css> [<style.css> ...]
+       webcss.py --check            (all presets with web keys)
 Replaces the block that starts with "/* ── <Label> " up to the end of
 html[data-scheme="dark"][data-theme="<preset>"] { … }. Only presets with the
 web keys (bg0 … accent2) qualify. Fails when a colour is not readable:
@@ -71,6 +72,12 @@ def block(name, label, pal):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--check"]:
+        for f in sorted(PRESETS.glob("*.yaml")):
+            if re.search(r"^bg0:", f.read_text(), re.M):
+                check(f.stem, load(f.stem))
+                print(f"{f.stem}: ok")
+        sys.exit()
     if len(sys.argv) < 3:
         sys.exit(__doc__)
     name, label = sys.argv[1], sys.argv[1].replace("-", " ").title()

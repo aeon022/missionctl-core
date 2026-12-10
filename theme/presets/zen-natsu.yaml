@@ -1,0 +1,72 @@
+# zen-natsu: seasonal Zen variant. Summer: sabi-asagi weathered teal and tsuyukusa dayflower.
+# Same surfaces as zen.yaml; only the accents follow the season.
+# Wabi-sabi earth tones from traditional Japanese colours (和色):
+# kinari, sumicha, rikyū-nezumi, kakishibu (accent), koke, bengara, kuchiba.
+#
+# To use: press T in any tool, or copy this file to
+# ~/.config/missionctl/theme.yaml.
+
+blue:
+  light: "#3a6562"
+  dark: "#93b8b2"
+green:
+  light: "#56663a"
+  dark: "#a9b98a"
+red:
+  light: "#953a2a"
+  dark: "#dd8c78"
+amber:
+  light: "#765819"
+  dark: "#d4b06c"
+muted:
+  light: "#625d4f"
+  dark: "#a59e8a"
+subtle:
+  light: "#d6cab6"
+  dark: "#3a332a"
+selected_bg:
+  light: "#d6cab6"
+  dark: "#3a332a"
+selected_fg:
+  light: "#3b322a"
+  dark: "#e3d9c7"
+hover_bg:
+  light: "#e8e0d1"
+  dark: "#221e19"
+on_accent:
+  light: "#f1ebe0"
+  dark: "#1b1814"
+
+# Surfaces and text for web and Obsidian (ignored by the terminal suite).
+# Source for Orbiter/Lander (tools/webcss.py) and the Obsidian theme
+# (missionctl-obsidian/theme/tools/palettes.py).
+bg0:
+  light: "#f1ebe0"
+  dark: "#1b1814"
+bg1:
+  light: "#e8e0d1"
+  dark: "#221e19"
+bg2:
+  light: "#f8f4ec"
+  dark: "#2a251f"
+bg3:
+  light: "#e6ddce"
+  dark: "#322c25"
+line:
+  light: "#d6cab6"
+  dark: "#3a332a"
+line2:
+  light: "#e0d6c4"
+  dark: "#2f2a23"
+text:
+  light: "#3b322a"
+  dark: "#ddd3c1"
+heading:
+  light: "#241d17"
+  dark: "#efe6d6"
+mid:
+  light: "#4d463b"
+  dark: "#c2b9a6"
+accent2:
+  light: "#3d5a85"
+  dark: "#9cb4d8"

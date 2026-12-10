@@ -5,6 +5,7 @@ import (
 	"path/filepath"
 	"strconv"
 	"testing"
+	"time"
 
 	"github.com/charmbracelet/lipgloss"
 )
@@ -158,4 +159,23 @@ func TestDefaultPresetIsTerminalClassicRestoresOldPalette(t *testing.T) {
 
 func lipglossAdaptive(light, dark string) lipgloss.AdaptiveColor {
 	return lipgloss.AdaptiveColor{Light: light, Dark: dark}
+}
+
+func TestSeasonalResolves(t *testing.T) {
+	for month, want := range map[time.Month]string{time.January: "zen-fuyu", time.April: "zen-haru",
+		time.July: "zen-natsu", time.October: "zen", time.December: "zen-fuyu"} {
+		got := Resolve(Seasonal, time.Date(2026, month, 15, 0, 0, 0, 0, time.UTC))
+		if got != want {
+			t.Errorf("%s: got %s, want %s", month, got, want)
+		}
+		if _, ok := presets[got]; !ok {
+			t.Errorf("%s: preset %s missing", month, got)
+		}
+	}
+	if Resolve("nord", time.Now()) != "nord" {
+		t.Error("other names must pass through")
+	}
+	if err := Apply(Seasonal); err != nil || Current() != Seasonal {
+		t.Errorf("Apply(seasonal): %v, current %s", err, Current())
+	}
 }
