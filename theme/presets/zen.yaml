@@ -1,35 +1,37 @@
 # Zen theme for the missionctl suite, light and dark.
+# Wabi-sabi earth tones from traditional Japanese colours (和色):
+# kinari, sumicha, rikyū-nezumi, kakishibu (accent), koke, bengara, kuchiba.
 #
 # To use: press T in any tool, or copy this file to
 # ~/.config/missionctl/theme.yaml.
 
 blue:
-  light: "#3a4a58"
-  dark: "#8ea0bc"
+  light: "#8a4f32"
+  dark: "#d49c7a"
 green:
-  light: "#3d6b40"
-  dark: "#80a884"
+  light: "#56663a"
+  dark: "#a9b98a"
 red:
-  light: "#b04030"
-  dark: "#d08070"
+  light: "#953a2a"
+  dark: "#dd8c78"
 amber:
-  light: "#7a6020"
-  dark: "#c8b080"
+  light: "#765819"
+  dark: "#d4b06c"
 muted:
-  light: "#6a6d80"
-  dark: "#8a7a6a"
+  light: "#625d4f"
+  dark: "#a59e8a"
 subtle:
-  light: "#cccdd8"
-  dark: "#2c2830"
+  light: "#d6cab6"
+  dark: "#3a332a"
 selected_bg:
-  light: "#cccdd8"
-  dark: "#2c2830"
+  light: "#d6cab6"
+  dark: "#3a332a"
 selected_fg:
-  light: "#282c38"
-  dark: "#b4bcc6"
+  light: "#3b322a"
+  dark: "#e3d9c7"
 hover_bg:
-  light: "#ecedf2"
-  dark: "#151416"
+  light: "#e8e0d1"
+  dark: "#221e19"
 on_accent:
-  light: "#f4f5f7"
-  dark: "#0f0e10"
+  light: "#f1ebe0"
+  dark: "#1b1814"
